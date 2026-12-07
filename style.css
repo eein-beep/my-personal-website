@@ -567,3 +567,61 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* CHILDHOOD SECTION */
+.childhood-section {
+    background: #fcecf0;
+    text-align: center;
+    padding: 80px 7%;
+}
+
+.childhood-intro {
+    color: #8b6878;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.childhood-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 40px;
+}
+
+.childhood-card {
+    background: #fffdf8;
+    padding: 15px 15px 10px;
+    width: 260px;
+    box-shadow: 0 8px 20px rgba(164, 91, 121, 0.15);
+    transform: rotate(-2deg);
+    transition: 0.3s ease;
+}
+
+.childhood-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.childhood-card:hover {
+    transform: rotate(0deg) translateY(-8px);
+}
+
+.childhood-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.childhood-card p {
+    color: #a45b79;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin: 12px 0 5px;
+}
+
+@media (max-width: 600px) {
+    .childhood-card {
+        width: 85%;
+    }
+}
